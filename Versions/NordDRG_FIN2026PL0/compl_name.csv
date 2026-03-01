@@ -158,8 +158,8 @@ compl,inclprop,varval_text_comb,nat_ver
 05C04,,Other heart failure,est/swe/lat/ice/den/fin/nor
 05C05,,Other rheumatic cardiacl complication,est/swe/lat/ice/den/fin/nor
 05C06,,Rheumatic myocarditis,est/swe/lat/ice/den/fin/nor
-05C07,,Flebitis in periferal veins,est/swe/lat/ice/den/fin/nor
-05C08,,Flebitis in central organs,est/swe/lat/ice/den/fin/nor
+05C07,,Phlebitis in peripheral veins,est/swe/lat/ice/den/fin/nor
+05C08,,Phlebitis in central organs,est/swe/lat/ice/den/fin/nor
 05C09,,Cardiac arrest,est/swe/lat/ice/den/fin/nor
 05C10,,Rupture of large artery,est/swe/lat/ice/den/fin/nor
 05C11,,Embolism or thrombosis of large artery,est/swe/lat/ice/den/fin/nor
@@ -190,7 +190,7 @@ compl,inclprop,varval_text_comb,nat_ver
 05C36,,Acute pericarditis,est/swe/lat/ice/den/fin/nor
 05C37,,Chronic pericarditis of hemopericardium,est/swe/lat/ice/den/fin/nor
 05C38,,Cardiomyopathy,est/swe/lat/ice/den/fin/nor
-05C39,,Cardiac arrythmia,est/swe/lat/ice/den/fin/nor
+05C39,,Cardiac arrhythmia,est/swe/lat/ice/den/fin/nor
 05C40,,Heart disease post cardiac surgery,est/swe/lat/ice/den/fin/nor
 05C42,,Complicated heart injury,est/swe/lat/ice/den/fin/nor
 05C43,,Heart transplant status,est/swe/lat/ice/den/fin/nor
@@ -207,8 +207,8 @@ compl,inclprop,varval_text_comb,nat_ver
 05G04,,Other heart failure- major CC,est/swe/lat/ice/den/fin/nor
 05G05,,Other rheumatic cardiacl complication- major CC,est/swe/lat/ice/den/fin/nor
 05G06,,Rheumatic myocarditis- major CC,est/swe/lat/ice/den/fin/nor
-05G07,,Flebitis in periferal veins- major CC,est/swe/lat/ice/den/fin/nor
-05G08,,Flebitis in central organs- major CC,est/swe/lat/ice/den/fin/nor
+05G07,,Phlebitis in peripheral veins- major CC,est/swe/lat/ice/den/fin/nor
+05G08,,Phlebitis in central organs- major CC,est/swe/lat/ice/den/fin/nor
 05G09,,Cardiac arrest- major CC,est/swe/lat/ice/den/fin/nor
 05G10,,Rupture of large artery- major CC,est/swe/lat/ice/den/fin/nor
 05G11,,Embolism or thrombosis of large artery- major CC,est/swe/lat/ice/den/fin/nor
@@ -249,7 +249,7 @@ compl,inclprop,varval_text_comb,nat_ver
 05G80,,Malignant neoplasm of heart- major CC,est/swe/lat/ice/den/fin/nor
 05G81,,Malignant neoplasm of mesothelioma of pericardium- major CC,est/swe/lat/ice/den/fin/nor
 05G83,,"Postprocedural disorder of circulatory system, unspecified- major CC",est/swe/lat/ice/den/fin/nor
-05G84,,Precence of mechanical heart- major CC,swe/lat/ice/den/fin/nor
+05G84,,Presence of mechanical heart- major CC,swe/lat/ice/den/fin/nor
 05I42,04X01,"Complicated heart injury, needs activation",est/swe/lat/ice/den/fin/nor
 06C01,,Bleeding esophageal varices,est/swe/lat/ice/den/fin/nor
 06C02,,Malignant neoplasm of colon area,est/swe/lat/ice/den/fin/nor
@@ -382,7 +382,7 @@ compl,inclprop,varval_text_comb,nat_ver
 08C19,,Fracture of cervical vertebra,est/swe/lat/ice/den/fin/nor
 08C20,,Fracture of other vertebra,est/swe/lat/ice/den/fin/nor
 08C21,,Dislocation of cervical vertebra,est/swe/lat/ice/den/fin/nor
-08C22,,Musculosceletal malignancy,est/swe/lat/ice/den/fin/nor
+08C22,,Musculoskeletal malignancy,est/swe/lat/ice/den/fin/nor
 08C23,,Connective tissue malignancy,est/swe/lat/ice/den/fin/nor
 08C24,,Skeletal system anomaly,est/swe/lat/ice/den/fin/nor
 08C25,,Reactive arthritis,est/swe/lat/ice/den/fin/nor
@@ -408,7 +408,7 @@ compl,inclprop,varval_text_comb,nat_ver
 08G19,,Fracture of cervical vertebra- major CC,est/swe/lat/ice/den/fin/nor
 08G20,,Fracture of other vertebra- major CC,est/swe/lat/ice/den/fin/nor
 08G21,,Dislocation of cervical vertebra- major CC,est/swe/lat/ice/den/fin/nor
-08G22,,Musculosceletal malignancy- major CC,est/swe/lat/ice/den/fin/nor
+08G22,,Musculoskeletal malignancy- major CC,est/swe/lat/ice/den/fin/nor
 08G23,,Connective tissue malignancy- major CC,est/swe/lat/ice/den/fin/nor
 08G24,,Skeletal system anomaly- major CC,est/swe/lat/ice/den/fin/nor
 08G25,,Reactive arthritis- major CC,est/swe/lat/ice/den/fin/nor
@@ -420,20 +420,18 @@ compl,inclprop,varval_text_comb,nat_ver
 09C02,,Impetigo,est/swe/lat/ice/den/fin/nor
 09C03,,Pilonidal cys with abscess,est/swe/lat/ice/den/fin/nor
 09C04,,Cellulitis,est/swe/lat/ice/den/fin/nor
-09C05,,Decubitus ulcer,swe/lat/ice/den/nor
 09C06,,Chronic ulcer of leg,est/swe/lat/ice/den/fin/nor
 09C07,,Pemfigus or pemfigoid,est/swe/lat/ice/den/fin/nor
 09C08,,Toxic erythema,est/swe/lat/ice/den/fin/nor
-09C09,,Skin mucosis,est/swe/lat/ice/den/fin/nor
+09C09,,Skin mycosis,est/swe/lat/ice/den/fin/nor
 09G01,,Open wound of chest- major CC,est/swe/lat/ice/den/fin/nor
 09G02,,Impetigo- major CC,est/swe/lat/ice/den/fin/nor
 09G03,,Pilonidal cys with abscess- major CC,est/swe/lat/ice/den/fin/nor
 09G04,,Cellulitis- major CC,est/swe/lat/ice/den/fin/nor
-09G05,,Decubitus ulcer- major CC,swe/lat/ice/den/nor
 09G06,,Chronic ulcer of leg- major CC,est/swe/lat/ice/den/fin/nor
 09G07,,Pemfigus or pemfigoid- major CC,est/swe/lat/ice/den/fin/nor
 09G08,,Toxic erythema- major CC,est/swe/lat/ice/den/fin/nor
-09G09,,Skin mucosis- major CC,est/swe/lat/ice/den/fin/nor
+09G09,,Skin mycosis- major CC,est/swe/lat/ice/den/fin/nor
 10C01,,Cystic fibrosis,est/swe/lat/ice/den/fin/nor
 10C02,,Complicated diabetes,est/swe/lat/ice/den/fin/nor
 10C03,,Cushing syndrome,est/swe/lat/ice/den/fin/nor
@@ -638,7 +636,6 @@ compl,inclprop,varval_text_comb,nat_ver
 18C24,,Dengue fever,swe/lat/fin/nor
 18C25,,Influenza,est/swe/lat/ice/den/fin/nor
 18C80,,Severe sepsis,swe/lat/ice/den/nor/est/fin
-18C81,,Septic shock,swe/lat/ice/den/nor
 18C90,,Other severe infection,est/swe/lat/ice/den/fin/nor
 18C99,,Complicated infection,est/swe/lat/ice/den/fin/nor
 18G01,,Complicated gonococcal infection- major CC,est/swe/lat/ice/den/fin/nor
@@ -666,7 +663,6 @@ compl,inclprop,varval_text_comb,nat_ver
 18G24,,Dengue fever- major CC,swe/lat/fin/nor
 18G25,,Influenza- major CC,est/swe/lat/ice/den/fin/nor
 18G80,,Severe sepsis- major CC,swe/lat/ice/den/nor/est/fin
-18G81,,Septic shock- major CC,swe/lat/ice/den/nor
 18G90,,Other severe infection- major CC,est/swe/lat/ice/den/fin/nor
 18G99,,Complicated infection- major CC,est/swe/lat/ice/den/fin/nor
 19C01,,Hallucinations,est/swe/lat/ice/den/fin/nor

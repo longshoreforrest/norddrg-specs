@@ -54,7 +54,6 @@ dgcat,varval_text_comb,nat_ver
 05M11,Angina,est/swe/lat/ice/den/fin/nor
 05M12,Syncope and collapse,est/swe/lat/ice/den/fin/nor
 05M13,Chest pain,est/swe/lat/ice/den/fin/nor
-05M20,Aftercare for cardiovascular diseases,swe
 05M90,"Mechanical complication of coronary artery bypass, valve grafts and heart transplant",est/swe/lat/ice/den/fin/nor
 05M99,Other circulatory system diagnoses,est/swe/lat/ice/den/fin/nor
 06M02,Malignancy of digestive system,est/swe/lat/ice/den/fin/nor
@@ -63,7 +62,6 @@ dgcat,varval_text_comb,nat_ver
 06M05,Uncomplicated peptic ulcer,est/swe/lat/ice/den/fin/nor
 06M06,Inflammatory bowel disease,est/swe/lat/ice/den/fin/nor
 06M07,G.I. obstruction,est/swe/lat/ice/den/fin/nor
-06M08,"Esophagitis, gastroenteritis and miscellaneous digestive disorders",est/swe/lat/ice/den/fin/nor
 06M99,Other digestive system diagnoses,est/swe/lat/ice/den/fin/nor
 07M01,Cirrhosis and alcoholic hepatitis,est/swe/lat/ice/den/fin/nor
 07M02,Malignancy of hepatobiliary system and pancreas,est/swe/lat/ice/den/fin/nor
@@ -135,22 +133,14 @@ dgcat,varval_text_comb,nat_ver
 18M04,Viral illness,est/swe/lat/ice/den/fin/nor
 18M99,Other infectious and parasitic disease diagnosis,est/swe/lat/ice/den/fin/nor
 19M01,Bipolar disorders,est/swe/lat/ice/den/fin/nor
-19M02,Other mood disorders,est/swe/lat/ice/den/nor
 19M03,Anxiety disorders,est/swe/lat/ice/den/fin/nor
-19M04,Enduring personality changes,est/swe/lat/ice/den/nor
-19M05,Acute stressreaction,est/swe/lat/ice/den/nor
-19M06,Other neuroses,est/swe/lat/ice/den/nor
 19M07,Disorders of personality,est/swe/lat/ice/den/fin/nor
 19M08,Organic disturbances,est/swe/lat/ice/den/fin/nor
 19M10,Schizophrenia,est/swe/lat/ice/den/fin/nor
-19M11,Chronic non-schizophrenic psychosis,est/swe/lat/ice/den/nor
-19M12,Short-term non-schizophrenic psychosis,est/swe/lat/ice/den/nor
-19M13,Other psychotic syndromes,est/swe/lat/ice/den/nor
 19M20,Alcohol and drug abuse,est/swe/lat/ice/den/fin/nor
 19M30,Mental retardation,est/swe/lat/ice/den/fin/nor
 19M31,Neuropsychiatric disorders,est/swe/lat/ice/den/fin/nor
 19M32,Eating disorders,est/swe/lat/ice/den/fin/nor
-19M33,Other psychiatric disorders of childhood,est/swe/lat/ice/den/nor
 19M40,Alchohol addiction,fin
 19M41,Psychatric examination and observation,fin
 19M42,Delirium,fin
@@ -170,7 +160,6 @@ dgcat,varval_text_comb,nat_ver
 19M56,Sleeping disorders,fin
 19M57,Severe organic disturbances,fin
 19M58,Impairment of mental functions,fin
-19M98,Other specific psychic disorders,est/swe/lat/ice/den/nor
 19M99,Other mental disorder diagnoses,est/swe/lat/ice/den/fin/nor
 21M01,Traumatic injury,est/swe/lat/ice/den/fin/nor
 21M02,Allergic reaction,est/swe/lat/ice/den/fin/nor
@@ -192,4 +181,3 @@ dgcat,varval_text_comb,nat_ver
 98M99,Other reproductive organ diseases or disorders,est/swe/lat/ice/den/fin/nor
 99M00,Code not acceptable as principal diagnosis,est/swe/lat/ice/den/fin/nor
 99M01,New unspecified diagnosis,swe/ice/lat/fin/nor
-99M02,Missing diagnos information,swe
